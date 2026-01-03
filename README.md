@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+This is my draft portfolic ReadMe. I am currently working on different pojects
+
 <!--
 **smitajoy/smitajoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
